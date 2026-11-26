@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- centered mic silhouette in safe zone -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,30c-6.6,0 -12,5.4 -12,12v16c0,6.6 5.4,12 12,12s12,-5.4 12,-12V42c0,-6.6 -5.4,-12 -12,-12z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,56c0,7.7 6.3,14 14,14s14,-6.3 14,-14h-4c0,5.5 -4.5,10 -10,10s-10,-4.5 -10,-10h-4z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M52,72h4v8h-4z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M44,80h20v4H44z"/>
+</vector>
